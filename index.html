@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONS — أنس | تابلوهات هاند ميد</title>
+<meta name="claude:search" content="Arabic and English website for ONS (أنس), a handmade textured wall art brand. Visitors scroll through a 3D gallery with an extruded logo and six works hung in coloured arches, open any painting to rotate it under a moving light, then read about the founders and follow the brand's social pages. A button at the top switches the language. Deep maroon, cream and gold. Also: virtual gallery, art portfolio, 3D showroom.">
+<meta name="description" content="أنس: تابلوهات يدوية بملمس بارز، من تصميم وتنفيذ زينة عنتر وملك أسامة.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<nav>
+  <a href="#top"><img src="assets/logo.png" alt="أنس" width="911" height="663"></a>
+  <a href="#works" data-en="Works">الأعمال</a>
+  <a href="#about" data-en="About">عن أنس</a>
+  <a href="#contact" data-en="Contact">تواصل معنا</a>
+  <button id="lang" type="button" lang="en" aria-label="Switch to English"></button>
+</nav>
+
+<header id="top">
+  <img class="flat-logo" src="assets/logo.png" alt="">
+  <div>
+    <h1 data-en="Handmade wall art you can feel">تابلوهات يدوية بملمس بارز</h1>
+    <p data-en="Designed and made by Zeina Anter and Malak Osama.">من تصميم وتنفيذ زينة عنتر وملك أسامة.</p>
+  </div>
+  <a class="btn" href="#works" data-en="Enter the gallery">ادخل المعرض</a>
+</header>
+
+<main>
+  <section id="works" aria-label="الأعمال" data-en-label="Works"></section>
+  <div id="rail"></div>
+
+  <section id="about">
+    <div class="story">
+      <figure><img src="assets/d12-easel.jpg" alt="لوحة «ورزق ربك خير وأبقى» على حامل في ضوء الشمس" data-en-alt="The Quranic verse painting on an easel in sunlight" loading="lazy" width="1400" height="1050"></figure>
+      <div>
+        <h2 data-en="ONS began with a lifelong friendship">أنس بدأت من صداقة عمر</h2>
+        <p data-en="Zeina Anter and Malak Osama are old friends who share a love of art. Every painting is made by hand, from the first layer to the last detail, so no two are the same.">أسّستها زينة عنتر وملك أسامة، صديقتان جمعهما حب الفن. كل لوحة تُنفَّذ باليد من أول طبقة إلى آخر تفصيلة، لذلك لا توجد قطعتان متطابقتان.</p>
+        <p data-en="Texture matters to us as much as colour. Each surface casts shadows that shift with the light in your room through the day.">نهتم بالملمس بقدر اهتمامنا باللون. اللوحة عندنا سطح تتغيّر ظلاله مع ضوء الغرفة على مدار اليوم.</p>
+        <a class="link" href="https://malak22550.github.io/maloka-zanzona/maloka%20zanzona%20(3).pdf" target="_blank" rel="noopener" data-en="Read the brand profile (PDF)">اقرأ ملف البراند (PDF)</a>
+      </div>
+    </div>
+
+    <div class="places">
+      <h2 data-en="Where do our paintings hang?">أين تُعلَّق لوحاتنا؟</h2>
+      <ul>
+        <li data-en="In homes">في البيوت</li>
+        <li data-en="With newlyweds">عند العرسان الجدد</li>
+        <li data-en="In offices">في المكاتب</li>
+        <li data-en="In cafés and boutiques">في الكافيهات والبوتيكات</li>
+        <li data-en="In interior designers' projects">في مشاريع مصممي الديكور</li>
+      </ul>
+    </div>
+
+    <div class="photos">
+      <h2 data-en="Photographed in real light">صور من الواقع</h2>
+      <div class="strip" id="strip" tabindex="0" aria-label="صور اللوحات" data-en-label="Photos of the paintings">
+        <figure><img src="assets/p9-calligraphy.jpg" alt="لوحة الآية أمام جدار من الطوب" data-en-alt="The verse painting against a brick wall" loading="lazy" width="1086" height="1448"><figcaption data-en="Your Lord’s provision is better and more lasting">ورزق ربك خير وأبقى</figcaption></figure>
+        <figure><img src="assets/d6-texture.jpg" alt="لوحة رمال دافئة وظل الشباك عليها" data-en-alt="Warm Sands with a window shadow across it" loading="lazy" width="1400" height="1050"><figcaption data-en="Warm Sands">رمال دافئة</figcaption></figure>
+        <figure><img src="assets/p11-arches.jpg" alt="قطعتا أقواس وشمس جنبًا إلى جنب" data-en-alt="The two Arches and Sun panels side by side" loading="lazy" width="1400" height="1050"><figcaption data-en="Arches and Sun">أقواس وشمس</figcaption></figure>
+        <figure><img src="assets/p7-blue.jpg" alt="قطعتا أفق أزرق جنبًا إلى جنب" data-en-alt="The two Blue Horizon panels side by side" loading="lazy" width="1400" height="1050"><figcaption data-en="Blue Horizon">أفق أزرق</figcaption></figure>
+      </div>
+      <div class="move"><button id="stripPrev" aria-label="الصورة السابقة" data-en-label="Previous photo">‹</button><button id="stripNext" aria-label="الصورة التالية" data-en-label="Next photo">›</button></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2 data-en="Found one you like?">أعجبتك لوحة؟</h2>
+      <p data-en="Message us on Instagram with its name as written in the gallery.">راسلنا على إنستجرام واذكر اسمها كما هو مكتوب في المعرض.</p>
+      <a class="btn" href="https://www.instagram.com/ons__arts" target="_blank" rel="noopener" data-en="Message us on Instagram">راسلنا على إنستجرام</a>
+      <div class="more">
+        <img src="assets/qr.png" alt="كود QR يفتح bio.site/ONSART" data-en-alt="QR code that opens bio.site/ONSART" width="600" height="600">
+        <ul>
+          <li><a href="https://www.facebook.com/share/1DUw5rYEf7/" target="_blank" rel="noopener" data-en="Facebook">فيسبوك</a></li>
+          <li><a href="https://www.tiktok.com/@ons4487" target="_blank" rel="noopener" data-en="TikTok">تيك توك</a></li>
+          <li><a href="https://bio.site/ONSART" target="_blank" rel="noopener" data-en="All links">كل الروابط</a></li>
+        </ul>
+      </div>
+    </div>
+    <footer data-en="© ONS">© أنس ONS</footer>
+  </section>
+</main>
+
+<dialog id="viewer" aria-labelledby="viewerName">
+  <div id="drag"></div>
+  <p><b id="viewerName"></b><span data-en="Drag to turn the painting. Move the pointer to move the light across it.">اسحب لتدوير اللوحة، وحرّك المؤشر ليتحرك الضوء على سطحها.</span></p>
+  <div class="tools">
+    <button id="zoomIn" aria-label="تكبير" data-en-label="Zoom in">+</button>
+    <button id="zoomOut" aria-label="تصغير" data-en-label="Zoom out">−</button>
+    <button id="flip" data-en="Turn it over">اقلب اللوحة</button>
+    <button id="close" data-en="Back to gallery">رجوع للمعرض</button>
+  </div>
+</dialog>
+
+<script src="three.min.js"></script>
+<script src="logo-shape.js"></script>
+<script src="works.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
